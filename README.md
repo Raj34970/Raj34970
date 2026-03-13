@@ -36,6 +36,14 @@ Most of my learning, experiments, and production-grade setups live inside my hom
 
 ## 🏠 Lxhome — My Homelab
 
+<div style="background-color: #EEEEEE; padding: 10px; margin:20px; border-radius: 10px;">
+<p align="center">
+  <img src="assets/lxhome.gif" alt="Architecture animation" width="700">
+</p>
+</div>
+
+</span>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Power~30W-green?style=flat-square" />
   <img src="https://img.shields.io/badge/Virtualization-Proxmox-orange?style=flat-square" />
